@@ -14,6 +14,7 @@
   <a href="https://rayxopanel.com/en/docs/">Docs</a> ·
   <a href="https://rayxopanel.com/docs/">Dokumentasi</a> ·
   <a href="https://rayxopanel.com/en/changelog/">Changelog</a> ·
+  <a href="https://rayxopanel.com/en/download/">Downloads</a> ·
   <a href="https://github.com/fianbiasa/rayxo/discussions">Discussions</a>
 </p>
 
@@ -43,7 +44,10 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, per-site limits, logs and GoAccess visitor reports. |
 | 🔑 **SSH & REST API** | SSH in a jail with SSH keys, and a REST API with login keys. |
 | 🔔 **Alerts & tickets** | Email and Telegram alerts, support tickets with attachments and messages to customers. |
-| 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, and a configuration editor that tests and rolls back. |
+| 💾 **Backups** | Customers back up and restore their own accounts, scheduled backups of every account, deleted accounts brought back, and a backup of the panel itself to restore on a new server. |
+| 🚚 **Moving in** | Move accounts from another RAYXO server, or import cPanel and DirectAdmin backups with their domains, databases, email and cron jobs. |
+| 🧾 **WHMCS module** | Create, suspend, terminate and change plans and passwords from WHMCS, single sign-on for customers, and disk and bandwidth sync. |
+| 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, a configuration editor that tests and rolls back, and the ionCube Loader. |
 | 🛡️ **Isolated accounts** | Every hosting account is its own Linux user. Sign in with 2FA or a passkey. |
 
 ## Install
