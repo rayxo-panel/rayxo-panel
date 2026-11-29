@@ -22,7 +22,7 @@
   <a href="https://github.com/fianbiasa/rayxo/releases/latest"><img src="https://img.shields.io/github/v/release/fianbiasa/rayxo?include_prereleases&label=release" alt="Latest release"></a>
   <img src="https://img.shields.io/badge/Ubuntu-24.04_LTS-E95420?logo=ubuntu&logoColor=white" alt="Ubuntu 24.04 LTS">
   <img src="https://img.shields.io/badge/arch-amd64_%7C_arm64-555" alt="amd64 and arm64">
-  <img src="https://img.shields.io/badge/status-beta-orange" alt="Beta">
+  <img src="https://img.shields.io/badge/status-stable-2ea44f" alt="Stable">
 </p>
 
 ---
@@ -33,8 +33,9 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | --- | --- |
 | 🌐 **Domains & redirects** | Subdomains, aliases, pointers, 301/302 redirects. Nginx in front of Apache, so `.htaccess` keeps working. |
 | 🐘 **Multi-PHP** | PHP 7.4 to 8.5 per domain, each site with its own PHP-FPM pool. |
+| 🟢 **Node.js apps** | Run a domain as a Node.js app (Node 22), such as Next.js, Nuxt or Express, as a service of the account with Nginx in front. |
 | 🔒 **Automatic SSL** | Let's Encrypt issued and renewed for you, including wildcards and `mail.<domain>`, or bring your own certificate. |
-| 🗄️ **MariaDB** | Databases, users, one-click phpMyAdmin, import and export, table repair, and remote access per IP. |
+| 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases and a private Redis instance per account. |
 | 📧 **Email hosting** | Mailboxes, forwarders, catch-all, automatic replies, filters and a spam filter per mailbox, with Roundcube webmail. DKIM, SPF and DMARC set up for you: 10/10 on mail-tester. |
 | 🧭 **DNS server** | PowerDNS zones from a template (resellers can have their own), a record editor for customers, and wildcard SSL through DNS. |
 | 📁 **FTP, SFTP & file manager** | FTPS locked to one folder, SFTP without a shell, and a file manager in the browser. |
@@ -42,13 +43,13 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 👥 **Resellers** | Reseller plans with overselling and per-account resource caps; resellers make their own plans and accounts, log in as a customer, and use their own brand, nameservers and sign-in domain. |
 | 📊 **Bandwidth & limits** | Bandwidth counted from the server's logs, 30-day graphs of bandwidth, disk, CPU and memory, monthly limits, plus CPU, memory and process limits per account (cgroups) for PHP, cron jobs and SSH. |
 | ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, per-site limits, logs and GoAccess visitor reports. |
-| 🔑 **SSH & REST API** | SSH in a jail with SSH keys, and a REST API with login keys. |
+| 🔑 **SSH & REST API** | SSH in a jail with SSH keys, Git and Composer, and a REST API with login keys. |
 | 🔔 **Alerts & tickets** | Email and Telegram alerts, support tickets with attachments and messages to customers. |
 | 💾 **Backups** | Customers back up and restore their own accounts, scheduled backups of every account with copies to SFTP, FTP/FTPS or S3, deleted accounts brought back, and a backup of the panel itself to restore on a new server. |
 | 🚚 **Moving in** | Move accounts from another RAYXO server, or import cPanel and DirectAdmin backups with their domains, databases, email and cron jobs. |
 | 🧾 **WHMCS module** | Create, suspend, terminate and change plans and passwords from WHMCS, single sign-on for customers, and disk and bandwidth sync. |
-| 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, a configuration editor that tests and rolls back, and the ionCube Loader. |
-| 🛡️ **Isolated accounts** | Every hosting account is its own Linux user. Sign in with 2FA or a passkey. |
+| 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, a configuration editor that tests and rolls back, config-drift detection, one-click panel updates, and the ionCube Loader. |
+| 🛡️ **Security** | Every hosting account is its own Linux user, and the web panel never runs as root. Sign in with 2FA or a passkey; a brute-force monitor (fail2ban), a firewall you manage from the panel, ModSecurity with the OWASP Core Rule Set, and the ClamAV antivirus with a quarantine. |
 
 ## Install
 
