@@ -34,6 +34,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🌐 **Domains & redirects** | Subdomains, aliases, pointers, 301/302 redirects. Nginx in front of Apache, so `.htaccess` keeps working. |
 | 🐘 **Multi-PHP** | PHP 7.4 to 8.5 per domain, each site with its own PHP-FPM pool. |
 | 🟢 **Node.js apps** | Run a domain as a Node.js app (Node 22), such as Next.js, Nuxt or Express, as a service of the account with Nginx in front. |
+| 📝 **WordPress** | Install WordPress in one click and look after it from the panel: core, plugin and theme updates, admin passwords, maintenance mode and removal, also for sites moved over from cPanel or DirectAdmin. |
 | 🔒 **Automatic SSL** | Let's Encrypt issued and renewed for you, including wildcards and `mail.<domain>`, or bring your own certificate. |
 | 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases and a private Redis instance per account. |
 | 📧 **Email hosting** | Mailboxes, forwarders, catch-all, automatic replies, filters and a spam filter per mailbox, with Roundcube webmail. DKIM, SPF and DMARC set up for you: 10/10 on mail-tester. |
