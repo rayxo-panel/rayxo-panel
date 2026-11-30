@@ -49,6 +49,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🚚 **Moving in** | Move accounts from another RAYXO server, or import cPanel and DirectAdmin backups with their domains, databases, email and cron jobs. |
 | 🧾 **WHMCS module** | Create, suspend, terminate and change plans and passwords from WHMCS, single sign-on for customers, and disk and bandwidth sync. |
 | 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, a configuration editor that tests and rolls back, config-drift detection, one-click panel updates, and the ionCube Loader. |
+| 🌏 **Two languages** | The whole panel in Indonesian and English: each user picks their own language, the admin sets the server's default, and emails and alerts follow each reader's language. |
 | 🛡️ **Security** | Every hosting account is its own Linux user, and the web panel never runs as root. Sign in with 2FA or a passkey; a brute-force monitor (fail2ban), a firewall you manage from the panel, ModSecurity with the OWASP Core Rule Set, and the ClamAV antivirus with a quarantine. |
 
 ## Install
