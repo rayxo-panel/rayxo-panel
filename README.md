@@ -34,7 +34,8 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🌐 **Domains & redirects** | Subdomains, aliases, pointers, 301/302 redirects. Nginx in front of Apache, so `.htaccess` keeps working. |
 | 🐘 **Multi-PHP** | PHP 7.4 to 8.5 per domain, each site with its own PHP-FPM pool. |
 | 🟢 **Node.js apps** | Run a domain as a Node.js app (Node 22), such as Next.js, Nuxt or Express, as a service of the account with Nginx in front. |
-| 📝 **WordPress** | Install WordPress in one click and look after it from the panel: core, plugin and theme updates, admin passwords, maintenance mode and removal, also for sites moved over from cPanel or DirectAdmin. |
+| 📝 **WordPress** | Install WordPress in one click and look after it from the panel: core, plugin and theme updates, admin passwords, maintenance mode and removal, also for sites moved over from cPanel or DirectAdmin. Try changes on a staging copy and push them live, and let sites update themselves at night. |
+| 🧱 **Laravel apps** | Install Laravel on any domain with Composer, as the account's own user, with a SQLite or MySQL database of its own; the domain shows the app right away. |
 | 🔒 **Automatic SSL** | Let's Encrypt issued and renewed for you, including wildcards and `mail.<domain>`, or bring your own certificate. |
 | 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases and a private Redis instance per account. |
 | 📧 **Email hosting** | Mailboxes, forwarders, catch-all, automatic replies, filters and a spam filter per mailbox, with Roundcube webmail. DKIM, SPF and DMARC set up for you: 10/10 on mail-tester. |
@@ -51,7 +52,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🧾 **WHMCS module** | Create, suspend, terminate and change plans and passwords from WHMCS, single sign-on for customers, and disk and bandwidth sync. |
 | 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, a configuration editor that tests and rolls back, config-drift detection, one-click panel updates, and the ionCube Loader. |
 | 🌏 **Two languages** | The whole panel in Indonesian and English: each user picks their own language, the admin sets the server's default, and emails and alerts follow each reader's language. |
-| 🛡️ **Security** | Every hosting account is its own Linux user, and the web panel never runs as root. Sign in with 2FA or a passkey; a brute-force monitor (fail2ban), a firewall you manage from the panel, ModSecurity with the OWASP Core Rule Set, and the ClamAV antivirus with a quarantine. |
+| 🛡️ **Security** | Every hosting account is its own Linux user, and the web panel never runs as root. Sign in with 2FA or a passkey; a brute-force monitor (fail2ban, WordPress sign-ins too), a firewall you manage from the panel, ModSecurity with the OWASP Core Rule Set, and the ClamAV antivirus with a quarantine. |
 
 ## Install
 
