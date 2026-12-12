@@ -44,7 +44,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 📦 **Plans & quotas** | Disk and inode quotas, per-plan limits (domains, databases, email accounts and more), bulk suspend and plan changes for hosting providers. |
 | 👥 **Resellers** | Reseller plans with overselling and per-account resource caps; resellers make their own plans and accounts, log in as a customer, and use their own brand, nameservers and sign-in domain. |
 | 📊 **Bandwidth & limits** | Bandwidth counted from the server's logs, 30-day graphs of bandwidth, disk, CPU and memory, monthly limits, plus CPU, memory and process limits per account (cgroups) for PHP, cron jobs and SSH. |
-| ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, per-site limits, logs and GoAccess visitor reports. |
+| ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, proc_open for Laravel and Composer, per-site limits, logs and GoAccess visitor reports. |
 | 🔑 **SSH & REST API** | SSH in a jail with SSH keys, Git and Composer, and a REST API with login keys. |
 | 🔔 **Alerts & tickets** | Email and Telegram alerts, support tickets with attachments and messages to customers. |
 | 💾 **Backups** | Customers back up and restore their own accounts, scheduled backups of every account with copies to SFTP, FTP/FTPS or S3, deleted accounts brought back, and a backup of the panel itself to restore on a new server. |
