@@ -38,13 +38,13 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 📝 **WordPress** | Install WordPress in one click and look after it from the panel: core, plugin and theme updates, admin passwords, maintenance mode and removal, also for sites moved over from cPanel or DirectAdmin. Try changes on a staging copy and push them live, and let sites update themselves at night. |
 | 🧱 **Laravel apps** | Install Laravel on any domain with Composer, as the account's own user, with a SQLite or MySQL database of its own; the domain shows the app right away. |
 | 🔒 **Automatic SSL** | Let's Encrypt issued and renewed for you, including wildcards and `mail.<domain>`, or bring your own certificate. |
-| 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases and a private Redis instance per account. |
+| 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases (backed up and moved with their roles) and a private Redis instance per account. |
 | 📧 **Email hosting** | Mailboxes, forwarders, catch-all, automatic replies, filters and a spam filter per mailbox, with Roundcube webmail. DKIM, SPF and DMARC set up for you: 10/10 on mail-tester. |
 | 🧭 **DNS server** | PowerDNS zones from a template (resellers can have their own), a record editor for customers, and wildcard SSL through DNS. |
 | 📁 **FTP, SFTP & file manager** | FTPS locked to one folder, SFTP without a shell, and a file manager in the browser. |
 | 📦 **Plans & quotas** | Disk and inode quotas, per-plan limits (domains, databases, email accounts and more), bulk suspend and plan changes for hosting providers. |
 | 👥 **Resellers** | Reseller plans with overselling and per-account resource caps; resellers make their own plans and accounts, log in as a customer, and use their own brand, nameservers and sign-in domain. |
-| 📊 **Bandwidth & limits** | Bandwidth counted from the server's logs, 30-day graphs of bandwidth, disk, CPU and memory, monthly limits, plus CPU, memory and process limits per account (cgroups) for PHP, cron jobs and SSH. |
+| 📊 **Bandwidth & limits** | Bandwidth counted from the server's logs, 30-day graphs of bandwidth, disk, CPU and memory, monthly limits, plus CPU, memory and process limits per account (cgroups) for PHP, Node.js and Python apps, Redis, cron jobs and SSH. |
 | ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, proc_open for Laravel and Composer, per-site limits, logs and GoAccess visitor reports. |
 | 🔑 **SSH & REST API** | SSH in a jail with SSH keys, Git and Composer, and a REST API with login keys. |
 | 🔔 **Alerts & tickets** | Email and Telegram alerts, support tickets with attachments and messages to customers. |
@@ -71,3 +71,4 @@ Then open `https://your-hostname:2222`. See the [installation guide](https://ray
 Development happens in **[fianbiasa/rayxo](https://github.com/fianbiasa/rayxo)**. Issues, pull requests and releases all live there.
 
 📬 [hi@rayxopanel.com](mailto:hi@rayxopanel.com)
+
