@@ -41,7 +41,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🔒 **Automatic SSL** | Let's Encrypt issued and renewed for you, including wildcards and `mail.<domain>`, or bring your own certificate. |
 | 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases (backed up and moved with their roles) and a private Redis instance per account. |
 | 📧 **Email hosting** | Mailboxes, forwarders, catch-all, automatic replies, filters and a spam filter per mailbox, with Roundcube webmail. DKIM, SPF and DMARC set up for you: 10/10 on mail-tester. |
-| 🧭 **DNS server** | PowerDNS zones from a template (resellers can have their own), a record editor for customers, and wildcard SSL through DNS. Optional DNS cluster: separate DNS servers, installed with the same script, answer for the domains of all your RAYXO servers, also while one of them is down. |
+| 🧭 **DNS server** | PowerDNS zones from a template (resellers can have their own), a record editor for customers, and wildcard SSL through DNS. DNSSEC per domain, and a check whether public resolvers already have a record. Optional DNS cluster: separate DNS servers, installed with the same script, answer for the domains of all your RAYXO servers, also while one of them is down. |
 | 📁 **FTP, SFTP & file manager** | FTPS locked to one folder, SFTP without a shell, and a file manager in the browser. |
 | 📦 **Plans & quotas** | Disk and inode quotas, per-plan limits (domains, databases, email accounts and more), bulk suspend and plan changes for hosting providers. |
 | 👥 **Resellers** | Reseller plans with overselling and per-account resource caps; resellers make their own plans and accounts, log in as a customer, and use their own brand, nameservers and sign-in domain. |
@@ -49,8 +49,8 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, proc_open for Laravel and Composer, per-site limits, logs and GoAccess visitor reports. |
 | 🔑 **SSH & REST API** | SSH in a jail with SSH keys, Git and Composer, the same shell in the browser through the panel's Terminal page, and a REST API with login keys. |
 | 🔔 **Alerts & tickets** | Email and Telegram alerts, support tickets with attachments and messages to customers. |
-| 💾 **Backups** | Customers back up and restore their own accounts, scheduled backups of every account with copies to SFTP, FTP/FTPS or S3, deleted accounts brought back, and a backup of the panel itself to restore on a new server. |
-| 🚚 **Moving in** | Move accounts from another RAYXO server, or import cPanel and DirectAdmin backups with their domains, databases, email and cron jobs. |
+| 💾 **Backups** | Customers back up and restore their own accounts, scheduled backups of every account with copies to SFTP, FTP/FTPS or S3, deleted accounts brought back with their DNS records, and a backup of the panel itself to restore on a new server. |
+| 🚚 **Moving in** | Move accounts from another RAYXO server with their DNS records, or import cPanel and DirectAdmin backups with their domains, databases, email and cron jobs. |
 | 🧾 **WHMCS module** | Create, suspend, terminate and change plans and passwords from WHMCS, single sign-on for customers, and disk and bandwidth sync. |
 | 🧰 **Admin tools** | Extra IP addresses, a process monitor, every account's login history, a configuration editor that tests and rolls back, config-drift detection, one-click panel updates, and the ionCube Loader. |
 | 🌏 **Two languages** | The whole panel in Indonesian and English: each user picks their own language, the admin sets the server's default, and emails and alerts follow each reader's language. |
