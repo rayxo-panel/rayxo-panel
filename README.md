@@ -32,7 +32,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | Feature | What you get |
 | --- | --- |
 | 🌐 **Domains & redirects** | Subdomains, aliases, pointers, 301/302 redirects. Nginx in front of Apache, so `.htaccess` keeps working. |
-| 🐘 **Multi-PHP** | PHP 7.4 to 8.5 per domain, each site with its own PHP-FPM pool. The admin installs and removes PHP versions and adds extensions, such as Memcached, MongoDB or IMAP, from the panel. |
+| 🐘 **Multi-PHP** | PHP 7.4 to 8.5 per domain, each site with its own PHP-FPM pool. The admin installs, updates and removes PHP versions and adds extensions, such as Memcached, MongoDB or IMAP, from the panel. |
 | 🟢 **Node.js apps** | Run a domain as a Node.js app (Node 22), such as Next.js, Nuxt or Express, as a service of the account with Nginx in front. |
 | 🐍 **Python apps** | Run a domain as a Python app, such as Flask, Django or FastAPI, from its own virtualenv as a service of the account with Nginx in front. |
 | 📝 **WordPress** | Install WordPress in one click and look after it from the panel: core, plugin and theme updates, admin passwords, maintenance mode and removal, also for sites moved over from cPanel or DirectAdmin. Try changes on a staging copy and push them live, and let sites update themselves at night. |
