@@ -42,6 +42,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🔒 **Automatic SSL** | Let's Encrypt issued and renewed for you, including wildcards and `mail.<domain>`, or bring your own certificate. |
 | 🗄️ **Databases** | MariaDB with one-click phpMyAdmin, import and export, table repair, and remote access per IP, plus PostgreSQL databases (backed up and moved with their roles) and a private Redis instance per account. |
 | 📧 **Email hosting** | Mailboxes, forwarders, catch-all, automatic replies, filters and a spam filter per mailbox, with Roundcube webmail. DKIM, SPF and DMARC set up for you: 10/10 on mail-tester. |
+| 🔎 **Email delivery** | What became of every email in the last 30 days: delivered, still being tried, or refused, with the reason in plain words. For customers, resellers and admins. |
 | 🧭 **DNS server** | PowerDNS zones from a template (resellers can have their own), a record editor for customers, and wildcard SSL through DNS. DNSSEC per domain, and a check whether public resolvers already have a record. Optional DNS cluster: separate DNS servers, installed with the same script, answer for the domains of all your RAYXO servers, also while one of them is down. |
 | 📁 **FTP, SFTP & file manager** | FTPS locked to one folder, SFTP without a shell, and a file manager in the browser. |
 | 📦 **Plans & quotas** | Disk and inode quotas, per-plan limits (domains, databases, email accounts and more), bulk suspend and plan changes for hosting providers. |
