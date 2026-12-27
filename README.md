@@ -35,6 +35,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 🐘 **Multi-PHP** | PHP 7.4 to 8.5 per domain, each site with its own PHP-FPM pool. The admin installs, updates and removes PHP versions and adds extensions, such as Memcached, MongoDB or IMAP, from the panel. |
 | 🟢 **Node.js apps** | Run a domain as a Node.js app (Node 22), such as Next.js, Nuxt or Express, as a service of the account with Nginx in front. |
 | 🐍 **Python apps** | Run a domain as a Python app, such as Flask, Django or FastAPI, from its own virtualenv as a service of the account with Nginx in front. |
+| 🔁 **Background processes** | Keep a command running, such as a Laravel queue worker, Horizon or Reverb: it starts again when it stops and when the server restarts. Reverb answers at the website's own address and SSL certificate. |
 | 📝 **WordPress** | Install WordPress in one click and look after it from the panel: core, plugin and theme updates, admin passwords, maintenance mode and removal, also for sites moved over from cPanel or DirectAdmin. Try changes on a staging copy and push them live, and let sites update themselves at night. |
 | 🧱 **Laravel apps** | Install Laravel on any domain with Composer, as the account's own user, with a SQLite or MySQL database of its own; the domain shows the app right away. |
 | 🧭 **Nginx rules** | Per website, in a form that is tested before use: response headers, paths such as `/api` answered by another app of the account, static folders, and an app's upload and time limits. Admins can add Nginx and Apache lines of their own to one website. |
@@ -47,7 +48,7 @@ RAYXO manages domains, SSL, PHP, databases, email, DNS, FTP, SSH and cron jobs o
 | 📁 **FTP, SFTP & file manager** | FTPS locked to one folder, SFTP without a shell, and a file manager in the browser. |
 | 📦 **Plans & quotas** | Disk and inode quotas, per-plan limits (domains, databases, email accounts and more), bulk suspend and plan changes for hosting providers. |
 | 👥 **Resellers** | Reseller plans with overselling and per-account resource caps; resellers make their own plans and accounts, log in as a customer, and use their own brand, nameservers and sign-in domain. |
-| 📊 **Bandwidth & limits** | Bandwidth counted from the server's logs, 30-day graphs of bandwidth, disk, CPU and memory, monthly limits, plus CPU, memory and process limits per account (cgroups) for PHP, Node.js and Python apps, Redis, cron jobs and SSH. |
+| 📊 **Bandwidth & limits** | Bandwidth counted from the server's logs, 30-day graphs of bandwidth, disk, CPU and memory, monthly limits, plus CPU, memory and process limits per account (cgroups) for PHP, Node.js and Python apps, background processes, Redis, cron jobs and SSH. |
 | ⚙️ **Per-website settings** | Error pages, password-protected folders, hotlink protection, MIME types, CGI, proc_open for Laravel and Composer, per-site limits, logs and GoAccess visitor reports. |
 | 🔑 **SSH & REST API** | SSH in a jail with SSH keys, Git and Composer, the same shell in the browser through the panel's Terminal page, and a REST API with login keys. |
 | 🔔 **Alerts & tickets** | Email and Telegram alerts, support tickets with attachments and messages to customers. |
